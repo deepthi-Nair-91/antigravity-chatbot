@@ -1,0 +1,11 @@
+Compare for loop and while loop in Python with example code.
+Comparison Prompts in Prompt Engineering
+
+A comparison prompt is used to compare two or more approaches, models, algorithms, outputs, or solutions.
+It helps analyze:
+
+Advantages vs disadvantages
+Accuracy differences
+Performance comparison
+Code comparison
+Output quality comparison

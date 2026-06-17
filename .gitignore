@@ -1,0 +1,5 @@
+# Git ignore file
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

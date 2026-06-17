@@ -1,0 +1,7 @@
+# Basic Prompting
+
+Prompt:
+Explain Machine Learning.
+
+Observation:
+Generic response generated.

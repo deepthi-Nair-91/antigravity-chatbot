@@ -1,0 +1,7 @@
+# Role-Based Prompting
+
+Prompt:
+You are an AI professor. Explain Deep Learning.
+
+Observation:
+Better educational explanation produced.
